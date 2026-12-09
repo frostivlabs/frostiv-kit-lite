@@ -1,0 +1,13 @@
+{
+  "name": "frostiv-kit-lite",
+  "version": "0.1.0",
+  "description": "Free, zero-dependency setup for AI coding agents on Node/TypeScript repos: AGENTS.md, CLAUDE.md, Cursor rules and two skills.",
+  "bin": { "frostiv-kit": "bin/frostiv-kit.js" },
+  "scripts": { "test": "node --test test/kit.test.js" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "author": "Frostiv Labs",
+  "homepage": "https://frostiv-labs.pages.dev",
+  "keywords": ["claude-code", "agents-md", "cursor-rules", "ai-coding", "cli"],
+  "files": ["bin", "lib", "packs", "skills", "assets", "README.md", "LICENSE", "CHANGELOG.md"]
+}

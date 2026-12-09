@@ -1,0 +1,1 @@
+{"id":"node","title":"Node.js / TypeScript","description":"Node.js and TypeScript commands and conventions for this repo","globs":["**/*.ts","**/*.tsx","**/*.js","**/*.jsx","**/*.mjs","package.json"]}
