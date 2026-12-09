@@ -11,7 +11,7 @@ One command reads your `package.json`, shows you a diff, and writes the agent fi
 Requires Node.js 20 or newer. There is no npm package yet, so run it from a clone:
 
 ```bash
-git clone https://github.com/azareo/frostiv-kit-lite.git
+git clone https://github.com/frostivlabs/frostiv-kit-lite.git
 node frostiv-kit-lite/bin/frostiv-kit.js init --dir /path/to/your/repo
 ```
 
