@@ -82,7 +82,7 @@ This lite edition is intentionally small. [Frostiv Agent Kit](https://frostiv-la
 - Detection reads `package.json` scripts. Monorepos are treated as the single `package.json` in the directory you point at.
 - Only Node.js / TypeScript has a pack in this edition.
 - Not published to npm yet. Run it from a clone.
-- I have not measured how much better an agent performs with these files. They make the instructions accurate and consistent; nothing more is claimed.
+- We have not measured how much better an agent performs with these files. They make the instructions accurate and consistent; nothing more is claimed.
 
 ## Development
 
